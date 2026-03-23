@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cafe Hungrella Menu</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+font-family:'Poppins',sans-serif;
+background:linear-gradient(to right,#f5e6d3,#fff);
+margin:0;
+}
+
+/* HEADER */
+header{
+background:#4b2e2b;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+header h1{
+font-size:32px;
+color:#ffcc70;
+}
+
+/* GRID */
+.menu{
+padding:15px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:12px;
+}
+
+/* SAME SIZE BOX */
+.category{
+background:white;
+padding:12px;
+border-radius:10px;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+height:220px;
+overflow-y:auto;
+}
+
+.category h2{
+font-size:15px;
+margin-bottom:6px;
+color:#4b2e2b;
+}
+
+/* ITEMS */
+label{
+display:flex;
+justify-content:space-between;
+font-size:12px;
+padding:3px 0;
+border-bottom:1px dashed #ddd;
+}
+
+/* ORDER */
+.orderbox{
+background:#4b2e2b;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+button{
+background:#ffcc70;
+padding:10px 20px;
+border-radius:20px;
+border:none;
+cursor:pointer;
+}
+
+input{
+margin:6px;
+padding:8px;
+border-radius:15px;
+border:none;
+width:180px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Cafe Hungrella</h1>
+<p>Ahilyanagar</p>
+</header>
+
+<div class="menu">
+
+<!-- SANDWICH -->
+<div class="category">
+<h2>🥪 Sandwich</h2>
+<label><input type="checkbox" value="VEG CLUB (NON GRILL) 70"> VEG CLUB (NON GRILL) ₹70</label>
+<label><input type="checkbox" value="VEG CLUB CHEESE (NON GRILL) 80"> VEG CLUB CHEESE (NON GRILL) ₹80</label>
+<label><input type="checkbox" value="VEG GRILL 70"> VEG GRILL ₹70</label>
+<label><input type="checkbox" value="VEG CHEESE GRILL 110"> VEG CHEESE GRILL ₹110</label>
+<label><input type="checkbox" value="CAPSICUM CHEESE GRILL 110"> CAPSICUM CHEESE GRILL ₹110</label>
+<label><input type="checkbox" value="MEXICAN CHEESE GRILL 110"> MEXICAN CHEESE GRILL ₹110</label>
+<label><input type="checkbox" value="CORN CHEESE GRILL 110"> CORN CHEESE GRILL ₹110</label>
+<label><input type="checkbox" value="PANEER CHEESE GRILL 120"> PANEER CHEESE GRILL ₹120</label>
+<label><input type="checkbox" value="SCHEZWAN PANEER CHEESE 130"> SCHEZWAN PANEER CHEESE ₹130</label>
+<label><input type="checkbox" value="PANEER CHEESE MAKHANI 130"> PANEER CHEESE MAKHANI ₹130</label>
+<label><input type="checkbox" value="PANEER CHEESE TANDOORI 130"> PANEER CHEESE TANDOORI ₹130</label>
+<label><input type="checkbox" value="CHOCOLATE GRILL SANDWICH 100"> CHOCOLATE GRILL SANDWICH ₹100</label>
+</div>
+
+<!-- DRINKS -->
+<div class="category">
+<h2>🥤 Drinks</h2>
+<label><input type="checkbox" value="COLD COFFEE 50"> COLD COFFEE ₹50</label>
+<label><input type="checkbox" value="CHOCOLATE COFFEE 60"> CHOCOLATE COFFEE ₹60</label>
+<label><input type="checkbox" value="BUTTERSCOTCH COFFEE 80"> BUTTERSCOTCH COFFEE ₹80</label>
+<label><input type="checkbox" value="HAZELNUT COFFEE 90"> HAZELNUT COFFEE ₹90</label>
+<label><input type="checkbox" value="COLD COFFEE/BROWNIE 120"> COLD COFFEE/BROWNIE ₹120</label>
+<label><input type="checkbox" value="VANILLA MILKSHAKE 50"> VANILLA MILKSHAKE ₹50</label>
+<label><input type="checkbox" value="ROSE MILKSHAKE 60"> ROSE MILKSHAKE ₹60</label>
+<label><input type="checkbox" value="MANGO MILKSHAKE 60"> MANGO MILKSHAKE ₹60</label>
+<label><input type="checkbox" value="STRAWBERRY MILKSHAKE 60"> STRAWBERRY MILKSHAKE ₹60</label>
+<label><input type="checkbox" value="BUTTERSCOTCH MILKSHAKE 60"> BUTTERSCOTCH MILKSHAKE ₹60</label>
+<label><input type="checkbox" value="CHOCOLATE MILKSHAKE 60"> CHOCOLATE MILKSHAKE ₹60</label>
+<label><input type="checkbox" value="PISTA MILKSHAKE 70"> PISTA MILKSHAKE ₹70</label>
+<label><input type="checkbox" value="DRED MILKSHAKE 70"> DRED MILKSHAKE ₹70</label>
+<label><input type="checkbox" value="BOURBON MILKSHAKE 70"> BOURBON MILKSHAKE ₹70</label>
+<label><input type="checkbox" value="HIDE&SEEK MILKSHAKE 90"> HIDE&SEEK MILKSHAKE ₹90</label>
+<label><input type="checkbox" value="KITKAT MILKSHAKE 100"> KITKAT MILKSHAKE ₹100</label>
+<label><input type="checkbox" value="BROWNIE MILKSHAKE 120"> BROWNIE MILKSHAKE ₹120</label>
+</div>
+
+<!-- MOCKTAIL -->
+<div class="category">
+<h2>🍹 Mocktail</h2>
+<label><input type="checkbox" value="LEMONADE 60"> LEMONADE ₹60</label>
+<label><input type="checkbox" value="VIRGIN MOJITO 70"> VIRGIN MOJITO ₹70</label>
+<label><input type="checkbox" value="GREEN APPLE 80"> GREEN APPLE ₹80</label>
+<label><input type="checkbox" value="BLUE LAGOON 80"> BLUE LAGOON ₹80</label>
+<label><input type="checkbox" value="MINT MOJITO 90"> MINT MOJITO ₹90</label>
+<label><input type="checkbox" value="PINK LADY 90"> PINK LADY ₹90</label>
+<label><input type="checkbox" value="BUBBLE GUM 90"> BUBBLE GUM ₹90</label>
+<label><input type="checkbox" value="KACCHI KAIRI 90"> KACCHI KAIRI ₹90</label>
+</div>
+
+<!-- HOT DRINKS -->
+<div class="category">
+<h2>☕ Hot Drinks</h2>
+<label><input type="checkbox" value="HOT COFFEE 30"> HOT COFFEE ₹30</label>
+<label><input type="checkbox" value="BLACK COFFEE 30"> BLACK COFFEE ₹30</label>
+<label><input type="checkbox" value="HOT CHOCOLATE 50"> HOT CHOCOLATE ₹50</label>
+<label><input type="checkbox" value="HOT CHOCOLATE/BROWNIE 100"> HOT CHOCOLATE/BROWNIE ₹100</label>
+<label><input type="checkbox" value="CAPPUCCINO 60"> CAPPUCCINO ₹60</label>
+</div>
+
+<!-- FRIES -->
+<div class="category">
+<h2>🍟 Fries</h2>
+<label><input type="checkbox" value="SALTED FRIES 60"> SALTED FRIES ₹60</label>
+<label><input type="checkbox" value="MASALA FRIES 60"> MASALA FRIES ₹60</label>
+<label><input type="checkbox" value="CHEESE FRIES 80"> CHEESE FRIES ₹80</label>
+<label><input type="checkbox" value="PERI PERI FRIES 90"> PERI PERI FRIES ₹90</label>
+<label><input type="checkbox" value="CHIPOTLE FRIES 110"> CHIPOTLE FRIES ₹110</label>
+<label><input type="checkbox" value="CHEESE LOADED FRIES 130"> CHEESE LOADED FRIES ₹130</label>
+</div>
+
+<!-- BURGER -->
+<div class="category">
+<h2>🍔 Burger</h2>
+<label><input type="checkbox" value="BURGER 60"> BURGER ₹60</label>
+<label><input type="checkbox" value="CHEESE BURGER 70"> CHEESE BURGER ₹70</label>
+<label><input type="checkbox" value="CORN CHEESE BURGER 80"> CORN CHEESE BURGER ₹80</label>
+<label><input type="checkbox" value="PANEER CHEESE BURGER 100"> PANEER CHEESE BURGER ₹100</label>
+<label><input type="checkbox" value="BURGER PIZZA 120"> BURGER PIZZA ₹120</label>
+<label><input type="checkbox" value="DOUBLE DEKKER BURGER 150"> DOUBLE DEKKER BURGER ₹150</label>
+</div>
+
+<!-- PASTA -->
+<div class="category">
+<h2>🍝 Pasta</h2>
+<label><input type="checkbox" value="REDSAUCE 120"> RED SAUCE ₹120</label>
+<label><input type="checkbox" value="WHITESAUCE 150"> WHITE SAUCE ₹150</label>
+<label><input type="checkbox" value="CHEESELOADED 200"> CHEESE LOADED ₹200</label>
+</div>
+
+<!-- PIZZA -->
+<div class="category">
+<h2>🍕 Pizza</h2>
+<label><input type="checkbox" value="MARGHERITA 90/120"> MARGHERITA ₹90/₹120</label>
+<label><input type="checkbox" value="VEGGIE 100/120"> VEGGIE ₹100/₹120</label>
+<label><input type="checkbox" value="CORN 110/150"> CORN ₹110/₹150</label>
+<label><input type="checkbox" value="MEXICAN WAVE 120/160"> MEXICAN WAVE ₹120/₹160</label>
+<label><input type="checkbox" value="PANEER 140/190"> PANEER ₹140/₹190</label>
+<label><input type="checkbox" value="HUNGRELLA SPL 250"> HUNGRELLA SPL ₹250</label>
+</div>
+
+<!-- ROLLS -->
+<div class="category">
+<h2>🌯 Rolls</h2>
+<label><input type="checkbox" value="VEG CHEESE ROLL 90"> VEG CHEESE ROLL ₹90</label>
+<label><input type="checkbox" value="CORN CHEESE ROLL 100"> CORN CHEESE ROLL ₹100</label>
+<label><input type="checkbox" value="MEXICAN CHEESE ROLL 130"> MEXICAN CHEESE ROLL ₹130</label>
+<label><input type="checkbox" value="PANEER CHEESE ROLL 140"> PANEER CHEESE ROLL ₹140</label>
+</div>
+
+<!-- QUICK BITES -->
+<div class="category">
+<h2>🍿 Quick Bites</h2>
+<label><input type="checkbox" value="SALSA NACHOS 100"> SALSA NACHOS ₹100</label>
+<label><input type="checkbox" value="CHEESE NACHOS 130"> CHEESE NACHOS ₹130</label>
+<label><input type="checkbox" value="CHEESE LOADED NACHOS 150"> CHEESE LOADED NACHOS ₹150</label>
+<label><input type="checkbox" value="CHEESE GARLIC BREAD 130"> CHEESE GARLIC BREAD ₹130</label>
+<label><input type="checkbox" value="CHEESE CHILLI TOAST 120"> CHEESE CHILLI TOAST ₹120</label>
+<label><input type="checkbox" value="CORN CHEESE BRUSCHETTA 120"> CORN CHEESE BRUSCHETTA ₹120</label>
+<label><input type="checkbox" value="PANEER CHEESE BRUSCHETTA 140"> PANEER CHEESE BRUSCHETTA ₹140</label>
+<label><input type="checkbox" value="HUNGRELLA SPECIAL PANEER BITES 150"> HUNGRELLA SPECIAL PANEER BITES ₹150</label>
+</div>
+
+<!-- MAGGI -->
+<div class="category">
+<h2>🍜 Maggi</h2>
+<label><input type="checkbox" value="PLAIN MAGGI 50"> PLAIN MAGGI ₹50</label>
+<label><input type="checkbox" value="PLAIN CHEESE 60"> PLAIN CHEESE ₹60</label>
+<label><input type="checkbox" value="MASALA MAGGI 50"> MASALA MAGGI ₹50</label>
+<label><input type="checkbox" value="MASALA CHEESE 60"> MASALA CHEESE ₹60</label>
+<label><input type="checkbox" value="SCHEZWAN CHEESE 70"> SCHEZWAN CHEESE ₹70</label>
+<label><input type="checkbox" value="CORN CHEESE 80"> CORN CHEESE ₹80</label>
+<label><input type="checkbox" value="CHEESE PERI PERI 90"> CHEESE PERI PERI ₹90</label>
+<label><input type="checkbox" value="PANEER 100"> PANEER ₹100</label>
+<label><input type="checkbox" value="TANDOORI PANEER MAKHANI 110"> TANDOORI PANEER MAKHANI ₹110</label>
+</div>
+
+</div>
+
+<div class="orderbox">
+<h2>Place Order</h2>
+<input type="text" id="name" placeholder="Customer Name"><br>
+<input type="number" id="table" placeholder="Table Number"><br>
+<button onclick="sendOrder()">Send Order</button>
+</div>
+
+<script>
+function sendOrder(){
+let name=document.getElementById("name").value
+let table=document.getElementById("table").value
+let items=document.querySelectorAll("input:checked")
+
+let order=""
+items.forEach(i=>order+=i.value+"%0A")
+
+window.open("https://wa.me/918767397199?text=Order%0AName:"+name+"%0ATable:"+table+"%0A"+order)
+}
+</script>
+
+</body>
+</html>
